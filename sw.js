@@ -1,4 +1,4 @@
-const CACHE = "habit-tracker-v1";
+const CACHE = "habit-tracker-v2";
 const scope = self.registration.scope;
 const url = (path) => new URL(path, scope).href;
 const INDEX_URL = url("./index.html");
