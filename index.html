@@ -22,10 +22,23 @@
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
     <title>Трекер привычек</title>
-    <script type="module" crossorigin src="./assets/index-BVITl7Xn.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CwIbV4eh.css">
+    <script type="module" crossorigin src="./assets/index-C8q7VEN6.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-4ERFc4ig.css">
   </head>
   <body>
+    <script>
+      // До отрисовки применяем сохранённую тему, чтобы не было вспышки.
+      try {
+        var saved = JSON.parse(localStorage.getItem("habit-tracker-store") || "{}");
+        if (saved && saved.state && saved.state.theme === "light") {
+          document.documentElement.dataset.theme = "light";
+        } else {
+          document.documentElement.dataset.theme = "dark";
+        }
+      } catch (e) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    </script>
     <div id="root"></div>
   </body>
 </html>
